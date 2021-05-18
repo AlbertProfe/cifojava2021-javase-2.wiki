@@ -77,9 +77,9 @@ view
 * /expensesProject0.2/src/view/**russianMenu.java**
 * /expensesProject0.2/src/view/**spanishMenu.java**
 
-`public static void AppStarting() {
+`public static void AppStarting() {`
 
-		ArrayList<User> users = new ArrayList<User>();
+		`ArrayList<User> users = new ArrayList<User>();
 		Scanner reader = new Scanner(System.in);
 		
 		//HashMap<String,Language> lenguages = new HashMap<String, Language>();
