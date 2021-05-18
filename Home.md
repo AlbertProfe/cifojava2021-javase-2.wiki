@@ -135,25 +135,35 @@ view
 We go deep on login just doing a nice draft of login and the need of a new package: utils.
 
 /expensesProject0.3/src
+
 controller
-/expensesProject0.3/src/controller/LanguagesController.java
-/expensesProject0.3/src/controller/LoginController.java
-/expensesProject0.3/src/controller/MainController.java
-/expensesProject0.3/src/controller/MenuController.java
-/expensesProject0.3/src/controller/UserController.java
+
+* /expensesProject0.3/src/controller/**LanguagesController.java**
+* /expensesProject0.3/src/controller/**LoginController.java**
+* /expensesProject0.3/src/controller/**MainController.java**
+* /expensesProject0.3/src/controller/**MenuController.java**
+* /expensesProject0.3/src/controller/**UserController.java**
+
 expensesProject
-/expensesProject0.3/src/expensesProject/Init.java
+
+* /expensesProject0.3/src/expensesProject/**Init.java**
+
 menu
-/expensesProject0.3/src/menu/catalanMenu.java
-/expensesProject0.3/src/menu/englishMenu.java
-/expensesProject0.3/src/menu/russianMenu.java
-/expensesProject0.3/src/menu/spanishMenu.java
+
+* /expensesProject0.3/src/menu/**catalanMenu.java**
+* /expensesProject0.3/src/menu/**englishMenu.java**
+* /expensesProject0.3/src/menu/**russianMenu.java**
+* /expensesProject0.3/src/menu/**spanishMenu.java**
+
 model
-/expensesProject0.3/src/model/Language.java
-/expensesProject0.3/src/model/User.java
+
+* /expensesProject0.3/src/model/**Language.java**
+* /expensesProject0.3/src/model/**User.java**
+
 utils
-/expensesProject0.3/src/utils/RandomUtils.java
-/expensesProject0.3/src/utils/UserUtils.java
+
+* /expensesProject0.3/src/utils/**RandomUtils.java**
+* /expensesProject0.3/src/utils/**UserUtils.java**
 
 
 ## Expenses Project v0.4
