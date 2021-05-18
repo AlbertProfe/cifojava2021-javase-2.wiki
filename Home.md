@@ -138,36 +138,114 @@ We go deep on login just doing a nice draft of login and the need of a new packa
 
 controller
 
-* /expensesProject0.3/src/controller/**LanguagesController.java**
-* /expensesProject0.3/src/controller/**LoginController.java**
-* /expensesProject0.3/src/controller/**MainController.java**
-* /expensesProject0.3/src/controller/**MenuController.java**
-* /expensesProject0.3/src/controller/**UserController.java**
+* /expensesProject0.3/src/controller/LanguagesController.java
+* /expensesProject0.3/src/controller/LoginController.java
+* /expensesProject0.3/src/controller/MainController.java
+* /expensesProject0.3/src/controller/MenuController.java
+* /expensesProject0.3/src/controller/UserController.java
 
 expensesProject
 
-* /expensesProject0.3/src/expensesProject/**Init.java**
+* /expensesProject0.3/src/expensesProject/Init.java
 
 menu
 
-* /expensesProject0.3/src/menu/**catalanMenu.java**
-* /expensesProject0.3/src/menu/**englishMenu.java**
-* /expensesProject0.3/src/menu/**russianMenu.java**
-* /expensesProject0.3/src/menu/**spanishMenu.java**
+* /expensesProject0.3/src/menu/catalanMenu.java
+* /expensesProject0.3/src/menu/englishMenu.java
+* /expensesProject0.3/src/menu/russianMenu.java
+* /expensesProject0.3/src/menu/spanishMenu.java
 
 model
 
-* /expensesProject0.3/src/model/**Language.java**
-* /expensesProject0.3/src/model/**User.java**
+* /expensesProject0.3/src/model/Language.java
+* /expensesProject0.3/src/model/User.java
 
 utils
 
-* /expensesProject0.3/src/utils/**_RandomUtils.java_**
-* /expensesProject0.3/src/utils/**_UserUtils.java_**
+* /expensesProject0.3/src/utils/**RandomUtils.java**
+* /expensesProject0.3/src/utils/**UserUtils.java**
 
 
 ## Expenses Project v0.4
 
+Login class implemented and draft of Expenses
+
+controller
+
+* /expensesProject0.4/src/controller/**ExpensesController.java**
+* /expensesProject0.4/src/controller/LanguagesController.java
+* /expensesProject0.4/src/controller/LoginController.java
+* /expensesProject0.4/src/controller/MainController.java
+* /expensesProject0.4/src/controller/MenuController.java
+* /expensesProject0.4/src/controller/UserController.java
+
+expensesProject
+
+* /expensesProject0.4/src/expensesProject/Init.java
+
+Managment
+
+* /expensesProject0.4/src/Managment/**ExpensesManagement.java**
+
+menu
+
+/expensesProject0.4/src/menu/catalanMenu.java
+/expensesProject0.4/src/menu/englishMenu.java
+/expensesProject0.4/src/menu/russianMenu.java
+/expensesProject0.4/src/menu/spanishMenu.java
+
+model
+
+* /expensesProject0.4/src/model/**Expense.java**
+* /expensesProject0.4/src/model/Language.java
+* /expensesProject0.4/src/model/User.java
+
+utils
+
+* /expensesProject0.4/src/utils/RandomUtils.java
+* /expensesProject0.4/src/utils/**UsersUtils.java**
+* /expensesProject0.4/src/utils/UserUtils.java
+
+
+`public static ArrayList<User> validateUser(Scanner reader, ArrayList<User> users) {
+		
+		int count = 1;
+		String userConsole;
+		String passwordConsole;
+		System.out.println("\nWelcome Login to Expenses");
+
+		do {
+
+			System.out.println("\nEnter Username : ");
+			userConsole = reader.next();
+
+			System.out.println("Enter Password : ");
+			passwordConsole = reader.next();
+
+			if (validateUserAndPassword(userConsole, passwordConsole, users)) {
+				System.out.println("Access Granted! Welcome!");
+				return users;
+
+			} else if (validateUser(userConsole, users)) {
+				System.out.println("Invalid Password!");
+			} else if (validatePassword(passwordConsole, users)) {
+				System.out.println("Invalid Username!");
+			} else {
+				System.out.println("Invalid Username & Password!");
+			}
+
+			System.out.println("Total attempts: " + count + "/3");
+			count++;
+
+			if (count == 4)
+				// to-do it is just a println
+				//we need to set field isBlocked to false
+				System.out.println("User blocked!");
+
+		} while (count < 4);
+
+		return users;
+	}`
 
 ## Expenses Project v0.5
 
