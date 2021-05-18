@@ -162,8 +162,8 @@ model
 
 utils
 
-* /expensesProject0.3/src/utils/**RandomUtils.java**
-* /expensesProject0.3/src/utils/**UserUtils.java**
+* /expensesProject0.3/src/utils/**_RandomUtils.java_**
+* /expensesProject0.3/src/utils/**_UserUtils.java_**
 
 
 ## Expenses Project v0.4
