@@ -189,10 +189,10 @@ Managment
 
 menu
 
-/expensesProject0.4/src/menu/catalanMenu.java
-/expensesProject0.4/src/menu/englishMenu.java
-/expensesProject0.4/src/menu/russianMenu.java
-/expensesProject0.4/src/menu/spanishMenu.java
+* /expensesProject0.4/src/menu/catalanMenu.java
+* /expensesProject0.4/src/menu/englishMenu.java
+* /expensesProject0.4/src/menu/russianMenu.java
+* /expensesProject0.4/src/menu/spanishMenu.java
 
 model
 
