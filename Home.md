@@ -20,6 +20,7 @@ expensesProject
 ## Expenses Project v0.1
 
 Creation of packages and language structure. Besides, we study next step, that is, login controller and the process of log in.
+
 In this version we practice **static** concept at `createUser static method`.
 
 /expensesProject0.1/src
@@ -67,7 +68,7 @@ expensesProject
 model
 
 * /expensesProject0.2/src/model/**Language.java**
-* /expensesProject0.2/src/model/*User.java**
+* /expensesProject0.2/src/model/**User.java**
 
 view
 
@@ -76,7 +77,83 @@ view
 * /expensesProject0.2/src/view/**russianMenu.java**
 * /expensesProject0.2/src/view/**spanishMenu.java**
 
+`public static void AppStarting() {
+
+		ArrayList<User> users = new ArrayList<User>();
+		Scanner reader = new Scanner(System.in);
+		
+		//HashMap<String,Language> lenguages = new HashMap<String, Language>();
+
+		Language english = new Language("English", "eng", "create", "login", "language", "quit");
+		Language catalan = new Language("Catalan", "cat", "crear", "logejar-se", "llengua", "sortir");
+		Language spanish = new Language("Spanish", "spa", "crear", "loguearse", "lengua", "salir");
+		Language russian = new Language("Russian", "rus");
+
+		Language lenguage = english;
+
+		while (true) {
+
+			MenuController.mainMenu(lenguage.getTag());
+
+			String command = reader.nextLine();
+
+			if (command.equals(lenguage.getQuit())) {
+				break;
+
+			} else if (command.equals(lenguage.getCreate())) {
+				UserController.createUser(reader, users);
+
+			} else if (command.equals(lenguage.getLogin())) {
+				LoginController.validateUser();
+
+			} else if (command.equals(lenguage.getLanguage())) {
+				String langaugeToSelect = LanguagesController.languageSelection(reader, lenguage);
+				if (langaugeToSelect.equals("english"))
+					lenguage = english;
+				if (langaugeToSelect.equals("catalan"))
+					lenguage = catalan;
+				if (langaugeToSelect.equals("spanish"))
+					lenguage = spanish;
+				if (langaugeToSelect.equals("russian"))
+					lenguage = russian;
+
+			} else {
+				System.out.println(
+						"\nPlease, you have to write \"create\", \"login\" or \"quit\". Try another time ...\n");
+			}
+
+		}
+
+		reader.close();
+
+	}`
+
+
+
 ## Expenses Project v0.3
+
+We go deep on login just doing a nice draft of login and the need of a new package: utils.
+
+/expensesProject0.3/src
+controller
+/expensesProject0.3/src/controller/LanguagesController.java
+/expensesProject0.3/src/controller/LoginController.java
+/expensesProject0.3/src/controller/MainController.java
+/expensesProject0.3/src/controller/MenuController.java
+/expensesProject0.3/src/controller/UserController.java
+expensesProject
+/expensesProject0.3/src/expensesProject/Init.java
+menu
+/expensesProject0.3/src/menu/catalanMenu.java
+/expensesProject0.3/src/menu/englishMenu.java
+/expensesProject0.3/src/menu/russianMenu.java
+/expensesProject0.3/src/menu/spanishMenu.java
+model
+/expensesProject0.3/src/model/Language.java
+/expensesProject0.3/src/model/User.java
+utils
+/expensesProject0.3/src/utils/RandomUtils.java
+/expensesProject0.3/src/utils/UserUtils.java
 
 
 ## Expenses Project v0.4
