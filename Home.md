@@ -13,7 +13,7 @@ Classes:
 ## Expenses Project v0.1
 
 Creation of packages and language structure. Besides, we study next step, that is, login controller and the process of log in.
-In this version we practice **static** concept at `createUser static `method.
+In this version we practice **static** concept at `createUser static method`.
 
 /expensesProject0.1/src
 
