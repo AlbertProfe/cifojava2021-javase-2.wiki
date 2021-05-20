@@ -251,3 +251,30 @@ utils
 
 ## Expenses Project v0.6
 
+## Expenses Project v0.7
+
+We create a HashMap in **languagesController**
+
+`public static HashMap<String, Language> initLanguages()`
+
+## Expenses Project v0.8
+
+Improvements in Management class: we add **Date** to Expenses.
+
+And we create all languages classes with all the messages in a HashMap
+
+
+## Expenses Project v0.9
+
+Add the language package and **refactor** to:
+
+* correct some variables names
+* relocate some methods
+* define future improvements
+* close definition of v1.0
+* arrange comments
+* find some bugs
+
+
+
+
